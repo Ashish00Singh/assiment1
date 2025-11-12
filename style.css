@@ -403,4 +403,9 @@ body {
 
 
 
-@media (max-width: 750px) {}
+@media (max-width: 750px) {
+    .bagsec2i, .bagsec2, .aerrro{
+
+        display: none;
+    }
+}
