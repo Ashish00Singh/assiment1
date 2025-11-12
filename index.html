@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body>
+    <!-- header -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container">
+            <a class="navbar-brand" href="/">
+                <img src="./assets/logo/logo.png" alt="">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav m-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Software Team
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Services</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link ">Technologies</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link ">Resources</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link ">Company</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <!-- <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" /> -->
+                    <button class="btn btn-outline-success" type="submit">Get in touch</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- hero Section -->
+    <div class="backimg">
+        <div class="d-flex container py-5">
+            <div class="row">
+                <div class="col-12 col-md-6 p-2">
+                    <div class="heroSecrion1">
+                        <p>Hire Dedicated</p>
+                        <!-- <div class="line"></div> -->
+                    </div>
+                    <h1 class="heroSecrion1text">
+                        Developers
+                    </h1>
+
+                    <h5 class="heroSecrion1h5">Top 1% Pre-Vetted, In-house & Dedicated Software Programmers</h5>
+
+                    <p class="textSmall">
+                        Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been
+                        the
+                        industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of
+                        type
+                        and
+                        scrambled
+                    </p>
+
+                    <div class="d-flex gap-3">
+                        <a class="btn ashibtn" href="#Diverse" role="button">View More</a>
+                        <a class="btn ashibtnborder" onclick="showPopup('contactFormModal')" href="#" role="button">Get in touch</a>
+                    </div>
+                </div>
+
+                <div class="col-12 mt-3  mt-xl-0 col-md-6 p-2 d-flex justify-content-center">
+                    <div class=" ">
+
+                        <div class="card border-0 shadow-sm" style="max-width: 450px;">
+                            <div class="card-body p-0">
+                                <div class="bg1 p-2 py-4">
+                                    <h5 class="text-center m-0">Create Your Team</h5>
+                                    <p class="text-center m-0">Lorem Ipsum Simply Dummy Text Of The Printing</p>
+                                </div>
+                                <form class="p-3" id="myForm">
+                                    <div class="d-flex gap-3 ">
+                                        <div class="mb-3">
+                                            <label for="exampleInputName1" class="form-label">Full Name</label>
+                                            <input type="name" placeholder="Enter You Name" class="form-control"
+                                                id="exampleInputName1" aria-describedby="emailHelp" required>
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="exampleInputEmail1" class="form-label">Email Adress</label>
+                                            <input type="email" placeholder="Enter You Email" class="form-control"
+                                                id="exampleInputEmail1" required>
+                                        </div>
+                                    </div>
+
+                                    <div class="d-flex gap-3 ">
+                                        <div class="mb-3">
+                                            <label for="exampleInputPhone1" class="form-label">Phone No</label>
+                                            <input type="phone" placeholder="Enter You Number" class="form-control"
+                                                id="exampleInputPhone1" aria-describedby="phone1" required>
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="exampleInputCountry1" class="form-label">Country</label>
+                                            <input type="country" placeholder="Enter You Country" class="form-control"
+                                                id="exampleInputCountry1" required>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-floating">
+                                        <textarea class="form-control" placeholder="Leave a comment here"
+                                            id="floatingTextarea2" style="height: 100px"></textarea>
+                                        <label for="floatingTextarea2">Enter you Project Brief</label>
+                                    </div>
+                                    <button class="btn ashibtn mt-2 w-100">Submit</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Our Diversen Technology -->
+
+    <div class="section2 py-5">
+        <img class="bagsec2" src="./assets/image/imagebg1.png" alt="">
+        <img class="bagsec2i" src="./assets/image/imagebg2.png" alt="">
+        <div class=" container" style="position: relative; z-index: 2;">
+            <div class="text-center ">
+                <h2 class="headertexr">Why Hire Developers From Our Name</h2>
+
+                <p class="textSmall m-auto" style="max-width: 850px;">Lorem Ipsum is simply dummy text of the printing
+                    and typesetting industry. Lorem Ipsum
+                    has been the industry's standard dummy text ever since</p>
+            </div>
+
+            <div class="row mt-5">
+                <div class="col-12 col-md-6 p-2 text-center">
+                    <img src="./assets/image/image2.png" alt="" style="max-width: 350px;">
+                </div>
+
+                <div class="col-12 col-md-6 p-2 m-auto">
+                    <h3 class="mb-4">High quality/cost ratio</h3>
+
+                    <ul class="section2list">
+                        <li class="mb-3">
+                            <div class="">
+                                <p class="mb-1 textlist">Hire Silicon Valley caliber at half the cost</p>
+                                <p class="textSmall">Hire the top 1% of 1.5 million+ developers from 150+ countries who
+                                    have
+                                    applied to
+                                    Turing.</p>
+                            </div>
+                        </li>
+
+                        <li class="mb-3">
+                            <div>
+                                <p class="mb-1 textlist">Hire Silicon Valley caliber at half the cost</p>
+                                <p class="textSmall">Hire the top 1% of 1.5 million+ developers from 150+ countries who
+                                    have
+                                    applied to
+                                    Turing.</p>
+                            </div>
+                        </li>
+                    </ul>
+
+
+                </div>
+            </div>
+
+            <div class="row mt-5">
+
+                <div class="col-12 col-md-6 p-2 m-auto">
+                    <h3 class="mb-4">High quality/cost ratio</h3>
+
+                    <ul class="section2list">
+                        <li class="mb-3">
+                            <div class="">
+                                <p class="mb-1 textlist">Hire Silicon Valley caliber at half the cost</p>
+                                <p class="textSmall">Hire the top 1% of 1.5 million+ developers from 150+ countries who
+                                    have
+                                    applied to
+                                    Turing.</p>
+                            </div>
+                        </li>
+
+                        <li class="mb-3">
+                            <div>
+                                <p class="mb-1 textlist">Hire Silicon Valley caliber at half the cost</p>
+                                <p class="textSmall">Hire the top 1% of 1.5 million+ developers from 150+ countries who
+                                    have
+                                    applied to
+                                    Turing.</p>
+                            </div>
+                        </li>
+                    </ul>
+
+
+                </div>
+
+                <div class="col-12 col-md-6 p-2 text-center">
+                    <img src="./assets/image/image1.png" alt="" style="max-width: 350px;">
+                </div>
+
+            </div>
+
+
+
+        </div>
+    </div>
+
+    <!-- Our Diverse Technology Competency -->
+
+    <div id="Diverse" class="section2 py-5">
+        <img src="./assets/image/aerrowIcon.png" alt="" style=" width: 80px; position: absolute; left: 10%;">
+
+        <div class=" container">
+            <div class="text-center ">
+                <h2 class="headertexr text-center">Our Diverse Technology Competency</h2>
+
+                <p class="textSmall m-auto" style="max-width: 850px;">Lorem Ipsum is simply dummy text of the printing
+                    and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since</p>
+            </div>
+
+            <div class="row justify-content-center gap-4 mt-5">
+                <div class=" col-4 card secction3card" style="width: 22rem; background-color: #F3F5FF;">
+                    <div class="card-body">
+                        <img class="my-4" src="./assets/icon/icon2.png" alt="" style=" width: 40px; height: 40px; ">
+                        <h5 class="card-title">Backend Development</h5>
+                        <p class="textSmall" style=" word-spacing: 5px;">
+                            .NET |
+                            C/C++ |
+                            Django |
+                            Firebase |
+                            Golang |
+                            Symfony |
+                            Laravel |
+                            Node |
+                            PHP |
+                            Python |
+                            Ruby on Rails |
+                            Java |
+                        </p>
+                    </div>
+                </div>
+                <!-- Fronted Development -->
+                <div class=" col-4 card  card1" style="width: 22rem; background-color: #FFF3E6;">
+                    <div class="card-body">
+                        <img class="my-4" src="./assets/icon/icon6.png" alt="" style=" width: 40px; height: 40px; ">
+                        <h5 class="card-title">Fronted Development</h5>
+                        <p class="textSmall" style=" word-spacing: 5px;">
+                            .NET |
+                            C/C++ |
+                            Django |
+                            Firebase |
+                            Golang |
+                            Symfony |
+                            Laravel |
+                            Node |
+                            PHP |
+                            Python |
+                            Ruby on Rails |
+                            Java |
+                        </p>
+                    </div>
+                </div>
+                <!-- Mobile Development -->
+                <div class=" col-4 card card2" style="width: 22rem; background-color: #FBEEFD;">
+                    <div class="card-body">
+                        <img class="my-4" src="./assets/icon/icon4.png" alt="" style=" width: 40px; height: 40px; ">
+                        <h5 class="card-title">Mobile Development</h5>
+                        <p class="textSmall" style=" word-spacing: 5px;">
+                            .NET |
+                            C/C++ |
+                            Django |
+                            Firebase |
+                            Golang |
+                            Symfony |
+                            Laravel |
+                            Node |
+                            PHP |
+                            Python |
+                            Ruby on Rails |
+                            Java |
+                        </p>
+                    </div>
+                </div>
+                <!-- Blockchain, Ai/ML -->
+                <div class=" col-4 card card3" style="width: 22rem; background-color: #EFFDFF;">
+                    <div class="card-body">
+                        <img class="my-4" src="./assets/icon/icon1.png" alt="" style=" width: 40px; height: 40px; ">
+                        <h5 class="card-title">Blockchain, Ai/ML</h5>
+                        <p class="textSmall" style=" word-spacing: 5px;">
+                            .NET |
+                            C/C++ |
+                            Django |
+                            Firebase |
+                            Golang |
+                            Symfony |
+                            Laravel |
+                            Node |
+                            PHP |
+                            Python |
+                            Ruby on Rails |
+                            Java |
+                        </p>
+                    </div>
+                </div>
+                <!-- DevOps & Low-Code -->
+                <div class=" col-4 card card4" style="width: 22rem; background-color: #FBFFF1;">
+                    <div class="card-body">
+                        <img class="my-4" src="./assets/icon/icon3.png" alt="" style=" width: 40px; height: 40px; ">
+                        <h5 class="card-title">DevOps & Low-Code</h5>
+                        <p class="textSmall" style=" word-spacing: 5px;">
+                            .NET |
+                            C/C++ |
+                            Django |
+                            Firebase |
+                            Golang |
+                            Symfony |
+                            Laravel |
+                            Node |
+                            PHP |
+                            Python |
+                            Ruby on Rails |
+                            Java |
+                        </p>
+                    </div>
+                </div>
+                <!-- E-commerce & CMS -->
+                <div class=" col-4 card card5" style="width: 22rem; background-color: #FFBCBC42;">
+                    <div class="card-body">
+                        <img class="my-4" src="./assets/icon/icon5.png" alt="" style=" width: 40px; height: 40px; ">
+                        <h5 class="card-title">E-commerce & CMS</h5>
+                        <p class="textSmall" style=" word-spacing: 5px;">
+                            .NET |
+                            C/C++ |
+                            Django |
+                            Firebase |
+                            Golang |
+                            Symfony |
+                            Laravel |
+                            Node |
+                            PHP |
+                            Python |
+                            Ruby on Rails |
+                            Java |
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+
+
+        </div>
+    </div>
+
+    <!-- Why Hire Software Developers in India? -->
+
+    <div class="py-5" style="background-color: #00003C; color: white;">
+        <div class="text-center ">
+            <h2 class="headertexr text-center">Why Hire Software Developers in India?</h2>
+        </div>
+
+        <div class="container">
+            <div class="row mt-5">
+                <div class="col-12 col-md-6 p-2 text-center">
+                    <img src="./assets/image/acco.png" alt="" style="width: 100%;">
+                </div>
+
+                <div class="col-12 col-md-6 p-2 m-auto  " style="max-width: 550px;">
+
+                    <div class="section4list">
+                        <div>
+                            English Speaking Programmers
+                            <p>&#8599;</p>
+                        </div>
+
+                        <div>
+                            Flexible Work Hours
+                            <p>&#8599;</p>
+                        </div>
+
+                        <div>
+                            Rapid Onboarding Process
+                            <p>&#8599;</p>
+                        </div>
+
+                        <div>
+                            Expertise in Top Technologies
+                            <p>&#8599;</p>
+                        </div>
+
+                        <div>
+                            Reliable Partner Credentials
+                            <p>&#8599;</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Top Companies Trust ValueCoders For Hiring Software Developers -->
+
+    <div class="container py-5">
+
+        <div class="row g-4">
+            <!-- Sidebar -->
+            <div class="col-lg-5">
+                <img src="./assets/image/Code typing-bro 1.png" alt="">
+            </div>
+
+            <!-- Main Content -->
+            <div class="col-lg-7 m-auto">
+                <div class="">
+                    <h2 class="headertexr ">Top Companies Trust ValueCoders For Hiring Software Developers</h2>
+
+                    <p class="section-description textSmall">
+                        Lorem Ipsum Is Simply Dummy Text Of The Printing And Typesetting Industry. Lorem Ipsum Has Been
+                        The Industry's Standard Dummy Text Ever Since The 1500s, When An Unknown Printer Took A Galley
+                        Of Type And Scrambled It To Make A Type Specimen Book.
+                    </p>
+
+                    <div class="benefits-grid textSmall">
+                        <div class="benefit-item">
+                            <div class="check-icon"></div>
+                            <span class="benefit-text">Client-Centric Approach</span>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="check-icon"></div>
+                            <span class="benefit-text">Best-In-Class Project Management</span>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="check-icon"></div>
+                            <span class="benefit-text">Global Quality Standards</span>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="check-icon"></div>
+                            <span class="benefit-text">Time-Zone Compatibility</span>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="check-icon"></div>
+                            <span class="benefit-text">Cutting-Edge Infrastructure</span>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="check-icon"></div>
+                            <span class="benefit-text">Agile Adaptability</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Our Hiring Process -->
+
+    <div class="py-5 ourhirinng">
+        <div class="text-center ">
+            <h2 class="headertexr text-center">Our Hiring Process</h2>
+
+            <p class="textSmall m-auto">Take a look at our simple and straightforward process
+                to hire software developers from ValueCoders.</p>
+        </div>
+
+        <div class="container text-center ">
+            <img src="./assets/image/Group 1000004258.png" alt="">
+        </div>
+    </div>
+
+    <!-- User Guide to Hire Dedicated Software Developers -->
+
+    <div class=" py-5" style="background-color: #F8F8F8;">
+        <h2 class="headertexr text-center my-4">User Guide To Hire Dedicated Software Developers</h2>
+
+        <div class="container">
+            <div class="row g-4">
+                <!-- Sidebar -->
+                <div class="col-lg-4">
+                    <div class="sidebar">
+                        <div class="sidebar-item active" onclick="loadSection('benefits')">
+                            Benefits Of Hiring Developers
+                        </div>
+                        <div class="sidebar-item " onclick="loadSection('factors')">
+                            Key Factors To Consider While Hiring
+                        </div>
+                        <div class="sidebar-item" onclick="loadSection('requirements')">
+                            Defining Your Project Requirements
+                        </div>
+                        <div class="sidebar-item" onclick="loadSection('model')">
+                            Choosing The Right Development Model
+                        </div>
+                        <div class="sidebar-item" onclick="loadSection('challenges')">
+                            Typical Challenges For Hiring Developers
+                        </div>
+                        <div class="sidebar-item" onclick="loadSection('freelancers')">
+                            Hiring Freelancers Vs. Dedicated Developers
+                        </div>
+                        <div class="sidebar-item" onclick="loadSection('communication')">
+                            Communication With Remote Developers
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Content -->
+                <div class="col-lg-8">
+                    <div class="content-section">
+                        <h2 class="section-title">Benefits Of Hiring Developers</h2>
+
+                        <p class="section-description textSmall">
+                            Lorem Ipsum Is Simply Dummy Text Of The Printing And Typesetting Industry. Lorem Ipsum Has
+                            Been
+                            The Industry's Standard Dummy Text Ever Since The 1500s, When An Unknown Printer Took A
+                            Galley
+                            Of Type And Scrambled It To Make A Type Specimen Book.
+                        </p>
+
+                        <div class="benefits-grid textSmall">
+                            <div class="benefit-item">
+                                <div class="check-icon"></div>
+                                <span class="benefit-text">Client-Centric Approach</span>
+                            </div>
+                            <div class="benefit-item">
+                                <div class="check-icon"></div>
+                                <span class="benefit-text">Best-In-Class Project Management</span>
+                            </div>
+                            <div class="benefit-item">
+                                <div class="check-icon"></div>
+                                <span class="benefit-text">Global Quality Standards</span>
+                            </div>
+                            <div class="benefit-item">
+                                <div class="check-icon"></div>
+                                <span class="benefit-text">Time-Zone Compatibility</span>
+                            </div>
+                            <div class="benefit-item">
+                                <div class="check-icon"></div>
+                                <span class="benefit-text">Cutting-Edge Infrastructure</span>
+                            </div>
+                            <div class="benefit-item">
+                                <div class="check-icon"></div>
+                                <span class="benefit-text">Agile Adaptability</span>
+                            </div>
+                        </div>
+
+                        <div class="developer-image">
+                            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&h=400&fit=crop"
+                                alt="Developer working on code" style="width: 100%;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- What Our Clients Have to Say About Us -->
+    <div class="container py-5">
+        <div class="text-center">
+            <img src="./assets/image/testimonial.png" alt="">
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer text-white">
+        <div class="container py-5">
+            <div class="row gy-4">
+
+                <!-- Logo and About -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="logo-icon d-flex align-items-center justify-content-center me-2">
+                            <i class="bi bi-lightning-charge-fill"></i>
+                        </div>
+                        <h5 class="fw-bold mb-0">Logoipsum</h5>
+                    </div>
+                    <p class="text-light small mb-4">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                        labore et.
+                    </p>
+                    <div class="d-flex gap-3 social-icons">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Software Team</a></li>
+                        <li><a href="#">Technologies</a></li>
+                        <li><a href="#">Resources</a></li>
+                        <li><a href="#">Company</a></li>
+                        <li><a href="#">Contact us</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold mb-3">Services</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Dedicated Development</a></li>
+                        <li><a href="#">Staff Augmentation Services</a></li>
+                        <li><a href="#">Software Development</a></li>
+                        <li><a href="#">Development Center</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Us -->
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold mb-3">Contact Us</h6>
+                    <ul class="list-unstyled contact-info">
+                        <li><i class="bi bi-geo-alt-fill me-2"></i>Envato, Level 13, 2 Elizabeth Victoria 3000 India
+                        </li>
+                        <li><i class="bi bi-telephone-fill me-2"></i>+91 861 944 1176</li>
+                        <li><i class="bi bi-envelope-fill me-2"></i>ezyoga@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="footer-bottom text-center py-2">
+            <p class="mb-0 small">logoname. 2023. All rights reserved</p>
+        </div>
+    </footer>
+
+
+    <!-- ✅ Success Modal -->
+    <div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-success">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title" id="successModalLabel">Success!</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    Your form has been successfully submitted 🎉
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-success" data-bs-dismiss="modal">OK</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 💬 Contact Form Modal -->
+  <div class="modal fade" id="contactFormModal" tabindex="-1" aria-labelledby="contactFormModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content border-0 shadow-lg">
+        <div class="modal-header text-white" style="background-color: #2DC67D;">
+          <h5 class="modal-title" id="contactFormModalLabel">Contact Our Team</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p class="text-muted text-center">Lorem Ipsum Simply Dummy Text Of The Printing</p>
+
+          <form class="p-3">
+            <div class="d-flex gap-3 flex-wrap">
+              <div class="mb-3 flex-fill">
+                <label for="exampleInputName1" class="form-label">Full Name</label>
+                <input type="text" placeholder="Enter Your Name" class="form-control" id="exampleInputName1" required>
+              </div>
+              <div class="mb-3 flex-fill">
+                <label for="exampleInputEmail1" class="form-label">Email Address</label>
+                <input type="email" placeholder="Enter Your Email" class="form-control" id="exampleInputEmail1" required>
+              </div>
+            </div>
+
+            <div class="d-flex gap-3 flex-wrap">
+              <div class="mb-3 flex-fill">
+                <label for="exampleInputPhone1" class="form-label">Phone No</label>
+                <input type="tel" placeholder="Enter Your Number" class="form-control" id="exampleInputPhone1" required>
+              </div>
+              <div class="mb-3 flex-fill">
+                <label for="exampleInputCountry1" class="form-label">Country</label>
+                <input type="text" placeholder="Enter Your Country" class="form-control" id="exampleInputCountry1" required>
+              </div>
+            </div>
+
+            <div class="form-floating mb-3">
+              <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea2" style="height: 100px" required></textarea>
+              <label for="floatingTextarea2">Enter your Project Brief</label>
+            </div>
+
+            <button type="submit" class="btn mt-2 w-100"  style="background-color: #2DC67D;">Submit</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+   
+    <script>
+
+
+        document.getElementById("myForm").addEventListener("submit", function (event) {
+            event.preventDefault(); // ✅ Stop the page from reloading or adding "?"
+            showPopup('successModal');
+        });
+
+
+        function loadSection(section) {
+            // Remove active class from all items
+            document.querySelectorAll('.sidebar-item').forEach(item => {
+                item.classList.remove('active');
+            });
+
+            // Add active class to clicked item
+            event.target.classList.add('active');
+
+            // Content for different sections
+            const content = {
+                benefits: {
+                    title: 'Benefits Of Hiring Developers',
+                    description: 'Lorem Ipsum Is Simply Dummy Text Of The Printing And Typesetting Industry. Lorem Ipsum Has Been The Industry\'s Standard Dummy Text Ever Since The 1500s, When An Unknown Printer Took A Galley Of Type And Scrambled It To Make A Type Specimen Book.',
+                    items: [
+                        'Client-Centric Approach',
+                        'Best-In-Class Project Management',
+                        'Global Quality Standards',
+                        'Time-Zone Compatibility',
+                        'Cutting-Edge Infrastructure',
+                        'Agile Adaptability'
+                    ]
+                },
+                factors: {
+                    title: 'Key Factors To Consider While Hiring',
+                    description: 'When hiring dedicated software developers, it\'s crucial to evaluate multiple aspects to ensure you make the right choice for your project. Consider technical expertise, communication skills, and cultural fit.',
+                    items: [
+                        'Technical Expertise & Skills',
+                        'Portfolio & Past Projects',
+                        'Communication Skills',
+                        'Problem-Solving Abilities',
+                        'Budget Considerations',
+                        'Team Collaboration'
+                    ]
+                },
+                requirements: {
+                    title: 'Defining Your Project Requirements',
+                    description: 'Clear project requirements are essential for successful software development. Define your goals, scope, timeline, and technical specifications before starting the hiring process.',
+                    items: [
+                        'Project Scope Definition',
+                        'Technology Stack Selection',
+                        'Timeline & Milestones',
+                        'Budget Planning',
+                        'Resource Allocation',
+                        'Success Metrics'
+                    ]
+                },
+                model: {
+                    title: 'Choosing The Right Development Model',
+                    description: 'Different projects require different development models. Whether you need dedicated developers, a project-based team, or staff augmentation, choose the model that aligns with your business goals.',
+                    items: [
+                        'Dedicated Team Model',
+                        'Fixed Price Projects',
+                        'Time & Material Model',
+                        'Staff Augmentation',
+                        'Hybrid Approach',
+                        'Agile Development'
+                    ]
+                },
+                challenges: {
+                    title: 'Typical Challenges For Hiring Developers',
+                    description: 'Hiring software developers comes with its own set of challenges. Understanding these obstacles helps you prepare better and make informed decisions throughout the hiring process.',
+                    items: [
+                        'Finding Qualified Talent',
+                        'Budget Constraints',
+                        'Time Zone Differences',
+                        'Communication Barriers',
+                        'Quality Assurance',
+                        'Cultural Differences'
+                    ]
+                },
+                freelancers: {
+                    title: 'Hiring Freelancers Vs. Dedicated Developers',
+                    description: 'Understanding the difference between freelancers and dedicated developers helps you make the right choice. Each option has its advantages depending on your project needs and long-term goals.',
+                    items: [
+                        'Cost Comparison',
+                        'Commitment Level',
+                        'Availability & Reliability',
+                        'Team Integration',
+                        'Long-term Support',
+                        'Project Complexity'
+                    ]
+                },
+                communication: {
+                    title: 'Communication With Remote Developers',
+                    description: 'Effective communication is key to successful remote collaboration. Establish clear communication channels, regular meetings, and use the right tools to stay connected with your development team.',
+                    items: [
+                        'Communication Tools',
+                        'Regular Stand-ups',
+                        'Documentation Standards',
+                        'Video Conferencing',
+                        'Project Management',
+                        'Feedback Loops'
+                    ]
+                }
+            };
+
+            const data = content[section];
+
+            // Update content
+            document.querySelector('.section-title').textContent = data.title;
+            document.querySelector('.section-description').textContent = data.description;
+
+            // Update benefits grid
+            const grid = document.querySelector('.benefits-grid');
+            grid.innerHTML = data.items.map(item => `
+                <div class="benefit-item">
+                    <div class="check-icon"></div>
+                    <span class="benefit-text">${item}</span>
+                </div>
+            `).join('');
+        }
+    </script>
+    <script src="./script.js"></script>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
